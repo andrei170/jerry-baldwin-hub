@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Funnel Blueprint · For Jerry · AG1</title>
+<meta name="description" content="Funnel Blueprint - built for Jerry Baldwin by AG1 Consulting.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Funnel Blueprint · For Jerry">
+<meta property="og:description" content="Part of the funnel audit + less-than-7-day install plan built for @pacificshorestrading by AG1 Consulting.">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script defer data-domain="andrei170.github.io" src="https://plausible.io/js/script.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-back"><span class="arrow">&larr;</span> Back to Hub</a>
+    <span class="nav-title">For Jerry · AG1</span>
+  </div>
+</nav>
+
+<article class="doc">
+  <header class="doc-header">
+    <span class="doc-tag">Architecture</span>
+    <h1>Funnel Blueprint - Jerry Baldwin</h1>
+  </header>
+
+  
+<p><strong>Architecture deliverable</strong> · Full funnel diagram, phase mapping, tech stack, integration points.</p>
+<hr />
+<h2>Top-Down Architecture</h2>
+<pre><code>COLD AUDIENCE
+  ├─ IG @pacificshorestrading (6K, daily reels)
+  ├─ YouTube long-form (Pillar content)
+  ├─ Podcast guest spots (Trader Merlin, Power Trading Radio)
+  └─ Paid traffic (Phase 4 - Meta + YouTube)
+        │
+        ▼
+LEAD MAGNET (Phase 1+2)
+  └─ &quot;5-Trade Rules-Based Futures Scorecard&quot; (ScoreApp / Typeform)
+       ├─ Returns 0-100 score
+       ├─ Captures email
+       └─ Segments by experience, platform, capital tier, biggest leak
+        │
+        ▼
+SEGMENTED EMAIL NURTURE
+  ├─ New trader segment   → Course curriculum drip (Trade Plan → Intro → Advanced)
+  ├─ Course graduate seg  → Mentorship cohort prompt (within 14 days of completion)
+  ├─ Funded-ready segment → Mentorship cohort + 1:1 office hours upsell
+  └─ Casual / unqualified → Weekly newsletter only
+        │
+        ▼
+OFFER LADDER
+  ├─ Tier 1 - Newsletter / scorecard (free)
+  ├─ Tier 2 - Courses ($549 - $1,149 standalone)
+  ├─ Tier 3 - Pacific Shores Futures Trader Mentorship cohort ($2,500 - $4,997, 12 weeks)
+  └─ Tier 4 - $197/hr 1:1 ad-hoc upgrade (existing offer)
+        │
+        ▼
+RETENTION + LTV
+  ├─ Cohort grad alumni group (compounds testimonial volume)
+  ├─ Quarterly cohort cycles (3-5/yr)
+  └─ Referral incentive for cohort grads
+</code></pre>
+<hr />
+<h2>Phase 1 (Days 1-3) - Core Mentorship Funnel Install</h2>
+<p><strong>Goal:</strong> Pacific Shores Futures Trader Mentorship cohort sales page live and converting.</p>
+<ul>
+<li>[ ] Cohort sales page deployed (HTML, mobile-responsive, Typeform application embedded)</li>
+<li>[ ] "A Word From Jerry" VSL embedded (custom 4-min film or Day-1 placeholder)</li>
+<li>[ ] Stripe + Whop checkout for $2.5K standard, $4.997K weekly-1:1 tier</li>
+<li>[ ] Confirmation email auto-trigger on enrolment</li>
+<li>[ ] Application Typeform routes to Calendly for fit-call OR direct enrolment based on tier</li>
+<li>[ ] Brand colours locked Day 1 (currently AG1-gold fallback - Jerry confirms palette)</li>
+</ul>
+<h2>Phase 2 (Days 4-7) - Scorecard + Nurture Layer</h2>
+<p><strong>Goal:</strong> 6K IG audience starts converting to segmented email list.</p>
+<ul>
+<li>[ ] "5-Trade Rules-Based Futures Scorecard" quiz live (ScoreApp / Typeform)</li>
+<li>[ ] 8-touch nurture sequence segmented by quiz tier</li>
+<li>[ ] Bio-link router on IG (ManyChat or direct - quiz becomes the primary CTA)</li>
+<li>[ ] 10-day welcome flow for new email subscribers</li>
+<li>[ ] Newsletter footer opt-in upgraded to above-the-fold scorecard CTA on the brochure</li>
+<li>[ ] Pre-cohort + post-cohort sequences activated for application flow</li>
+</ul>
+<h2>Phase 3 (Post-Install · Ongoing) - Content Compound</h2>
+<ul>
+<li>[ ] Photoshoot + B-roll banking for cohort launches and IG content</li>
+<li>[ ] 40-hook bank rolled into IG / YT shorts calendar</li>
+<li>[ ] Podcast guest pivot - Trader Merlin and Power Trading Radio cross-promotion routed to scorecard</li>
+<li>[ ] YouTube long-form weekly anchored on Pillar 1 (Daily Process) + Pillar 2 (Funded Prop)</li>
+<li>[ ] Cohort launch content sequence (30-day pre-sell calendar)</li>
+</ul>
+<h2>Phase 4 (Post-Install · Ongoing) - Paid Traffic</h2>
+<ul>
+<li>[ ] Pixel + GA4 + retargeting tags installed and firing</li>
+<li>[ ] Top-performing organic reels boosted on Meta + YT shorts</li>
+<li>[ ] Retargeting campaigns for cohort sales page abandons + scorecard quiz starts</li>
+<li>[ ] Cold campaigns to lookalike audiences of mentorship cohort buyers</li>
+<li>[ ] Lead-flow target · scaling toward predictable cohort fill rate</li>
+</ul>
+<hr />
+<h2>Tech Stack</h2>
+<table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>Tool</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Site / landing pages</td>
+<td>HTML + Cloudflare Pages or Webflow</td>
+<td>Speed, no CMS overhead for a brochure-grade build</td>
+</tr>
+<tr>
+<td>Daily live room</td>
+<td>YouCanTrade (existing)</td>
+<td>Already running - keep on-platform</td>
+</tr>
+<tr>
+<td>Scorecard quiz</td>
+<td>ScoreApp or Typeform</td>
+<td>Native segmentation, quiz logic, email routing</td>
+</tr>
+<tr>
+<td>Email + automation</td>
+<td>ConvertKit or ActiveCampaign</td>
+<td>Tag-based segmentation, course-completion triggers</td>
+</tr>
+<tr>
+<td>Application form</td>
+<td>Typeform</td>
+<td>Mentorship application + Calendly handoff</td>
+</tr>
+<tr>
+<td>Calendar</td>
+<td>Calendly</td>
+<td>Fit-calls, 1:1 booking, office hours</td>
+</tr>
+<tr>
+<td>Checkout</td>
+<td>Stripe + Whop</td>
+<td>Stripe for cohort, Whop for invoice flow if needed</td>
+</tr>
+<tr>
+<td>Course delivery</td>
+<td>Existing course platform (no change)</td>
+<td>Don't disrupt Jerry's current course infrastructure</td>
+</tr>
+<tr>
+<td>Analytics</td>
+<td>Plausible / GA4</td>
+<td>Lightweight, privacy-first</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Integration Points</h2>
+<ol>
+<li><strong>YouCanTrade live room access</strong> - cohort enrolment auto-grants daily live room access (or includes the YCT subscription cost in cohort pricing)</li>
+<li><strong>Course platform → email automation</strong> - course completion triggers post-purchase nurture sequence</li>
+<li><strong>Scorecard → email automation</strong> - quiz completion triggers segmented welcome flow</li>
+<li><strong>Application Typeform → Calendly + Stripe</strong> - $2.5K tier direct enrolment, $4.997K tier routes to fit-call first</li>
+<li><strong>Cohort grad → alumni group</strong> - automatic addition on cohort completion, drives retention + referral</li>
+</ol>
+<hr />
+<h2>Day-By-Day Install Schedule (Days 1-7)</h2>
+<table>
+<thead>
+<tr>
+<th>Day</th>
+<th>Build</th>
+<th>Owner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Day 1</td>
+<td>Cohort sales page deployed, brand colours locked</td>
+<td>AG1</td>
+</tr>
+<tr>
+<td>Day 2</td>
+<td>VSL placeholder embedded, Stripe + Whop checkout live</td>
+<td>AG1 + Jerry (VSL film)</td>
+</tr>
+<tr>
+<td>Day 3</td>
+<td>Scorecard quiz built, email automation tagged</td>
+<td>AG1</td>
+</tr>
+<tr>
+<td>Day 4</td>
+<td>8-touch nurture sequence written + scheduled</td>
+<td>AG1</td>
+</tr>
+<tr>
+<td>Day 5</td>
+<td>Application Typeform + Calendly routing live</td>
+<td>AG1</td>
+</tr>
+<tr>
+<td>Day 6</td>
+<td>Course completion sequences live</td>
+<td>AG1</td>
+</tr>
+<tr>
+<td>Day 7</td>
+<td>End-to-end test, scorecard pushed to IG bio, first cohort enrolment open</td>
+<td>AG1 + Jerry</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Money in the bank inside 7 days</strong> - first cohort enrolment opens Day 7. Cohort kickoff Day 14-21 (depending on Jerry's preferred cycle).</p>
+<hr />
+<h2>Compliance Notes</h2>
+<ul>
+<li>All cohort + landing copy reviewed for income-claim language before deploy</li>
+<li>Funded prop account referenced as credibility, not as guaranteed outcome</li>
+<li>Testimonials carry standard "individual results vary" disclaimer</li>
+<li>No "guarantee," "promise," "make X per week" language anywhere on the funnel</li>
+<li>Risk disclaimer footer on every page mentioning trading</li>
+</ul>
+<hr />
+<h2>What Stays Untouched</h2>
+<ul>
+<li>YouCanTrade daily live room (already running, keep on-platform)</li>
+<li>Existing 4 courses (already shipped, don't restructure - just add post-purchase sequences)</li>
+<li>$197/hr 1:1 (keep as ad-hoc upgrade tier, route mentorship grads into it)</li>
+<li>pacificshorestrading.com brochure (cohort lives on a dedicated landing, not retrofitted to the brochure)</li>
+</ul>
+
+  <footer class="doc-footer">
+    <a href="index.html" class="doc-footer-link">Back to Hub</a>
+    <div class="doc-meta">Prepared 2026-05-01 &middot; Built for @pacificshorestrading</div>
+  </footer>
+</article>
+
+</body>
+</html>
